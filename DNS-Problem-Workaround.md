@@ -1,0 +1,3 @@
+If you are facing problems with DNS resolving and you haven't set up an RTC module, then you can disable DNSSEC in `systemd-resolved` configuration, at `/etc/systemd/resolved.conf` by adding `DNSSEC=no` under the `[Resolve]` section and restart its service.
+
+Please note that this should be considered as a **temporary workaround**, as it degrades security and it is better to [synchronize date and time through network](https://wiki.archlinux.org/index.php/systemd-timesyncd) or/and use an RTC module.
