@@ -7,3 +7,6 @@ It seems that the kernel module is expecting your firmware configuration file to
 ```
 # cp /usr/lib/firmware/brcm/brcmfmac43430-sdio.AP6212.txt /usr/lib/firmware/brcm/brcmfmac43430-sdio.sinovoip,bpi-m2-zero.txt
 ```
+
+**Problem**: I can't resolve any domain names. It seems that DNS isn't working, but ping seems to work fine.
+**Solution**: This is because of your date and time settings. Use time synchronization, or even better, an RTC module. For a temporary workaround, take a look at [this](https://github.com/hadi77ir/BananaPi-Wireless-Firmware/wiki/DNS-Problem-Workaround).
